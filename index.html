@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Airi Song Request</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+<canvas id="sky"></canvas>
+
+<div class="card">
+    <h1>🎵 Song Request</h1>
+    <p>Kirim request lagu favoritmu.</p>
+
+    <form id="requestForm">
+        <input type="text" id="from_name" placeholder="Nama" required>
+        <input type="email" id="from_email" placeholder="Email" required>
+        <input type="text" id="song_name" placeholder="Judul Lagu" required>
+        <textarea id="message" placeholder="Pesan tambahan (opsional)"></textarea>
+        <button type="submit">Kirim Request</button>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
